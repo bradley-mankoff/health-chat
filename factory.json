@@ -1,7 +1,0 @@
-{
-  "tracker": "piyaz",
-  "piyaz_project": "HCH",
-  "base_branch": "main",
-  "gate": "pytest -q",
-  "max_concurrent": 3
-}
