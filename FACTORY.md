@@ -1,7 +1,7 @@
 # Factory (health-chat)
 
-The Mode B factory wraps this repo; the rules live there, not here.
-Manual: `../omp-modes/docs/human.md`. Behavior defaults are shared — this
+The Software Factory wraps this repo; the rules live there, not here.
+Manual: `../software-factory/docs/human.md`. Behavior defaults are shared. This
 repo carries identity plus deliberate deviations only (see `factory.json`).
 
 Repo identity:

@@ -95,7 +95,7 @@ async function init() {
   await rpc("initialize", {
     protocolVersion: "2025-03-26",
     capabilities: {},
-    clientInfo: { name: "omp-modes", version: "0.1" },
+    clientInfo: { name: "software-factory", version: "0.1" },
   });
   try {
     await rpc("notifications/initialized", {});

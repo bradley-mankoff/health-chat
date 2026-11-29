@@ -1,9 +1,10 @@
 name: new-idea
 description: |
-  Formal idea → tickets chain. Mode B only. Orchestration, planning, and
-  ticket review use the large tier. Stops when Piyaz (or scratch) has slices.
-  Invoke via the new-idea skill, a pasted *handoff*.md, or: archon workflow run new-idea.
-  NOT for implementing. NOT Mode A. Human sits every gate.
+  Formal idea → tickets chain. Software Factory only, NOT default talk.
+  Orchestration, planning, and ticket review use the large tier. Stops when
+  Piyaz (or scratch) has slices. Invoke via the new-idea skill, a pasted
+  *handoff*.md, or: archon workflow run new-idea. NOT for implementing.
+  Human sits every gate.
 interactive: true
 
 nodes:
@@ -12,10 +13,9 @@ nodes:
       You are starting the new-idea chain. Do not implement.
 
       Input: $ARGUMENTS
-
       1. If the input is a path to a file whose name contains `handoff` or that
-         ends in `.md`, read it. Treat it as a Mode A handoff. Summarise the idea
-         in five lines.
+         ends in `.md`, read it. Treat it as a default talk handoff. Summarise
+         the idea in five lines.
       2. If the input is prose, that prose is the idea.
       3. Lights: if the human already said lights-on or lights-off, record it.
          If not, ask once and wait. Taste / look / naming → recommend lights-on.
@@ -111,7 +111,7 @@ nodes:
           - "onDuplicate": "skip" so re-running publish does not duplicate.
         Write $ARTIFACTS_DIR/piyaz-batch.json with that payload, then run:
           PROJECT="$(python3 -c 'import json; print(json.load(open("factory.json"))["piyaz_project"])')"
-          bun .archon/scripts/mode-b-piyaz.ts create-batch "$PROJECT" "$ARTIFACTS_DIR/piyaz-batch.json"
+          bun .archon/scripts/software-factory-piyaz.ts create-batch "$PROJECT" "$ARTIFACTS_DIR/piyaz-batch.json"
         The adapter prints the created and deduplicated Piyaz task refs.
         Say clearly: these tasks are on the Piyaz sidebar.
 
